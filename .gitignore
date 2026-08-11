@@ -1,0 +1,8 @@
+# Loopany synced content home — not part of the codebase
+/loopany/
+
+# Build output & dependencies
+/node_modules/
+/dist/
+/build/
+/coverage/
